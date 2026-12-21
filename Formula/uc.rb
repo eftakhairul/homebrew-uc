@@ -5,21 +5,21 @@
 class Uc < Formula
   desc "Single command that dispatches to your personal collection of scripts"
   homepage "https://github.com/eftakhairul/uc"
-  version "0.1.4"
+  version "0.1.5"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/eftakhairul/uc/releases/download/v0.1.4/uc_0.1.4_Darwin_x86_64.tar.gz"
-      sha256 "b6e4a8fda5d009194120fcf62c6f5129262edb5c17300714dacddb1057c52331"
+      url "https://github.com/eftakhairul/uc/releases/download/v0.1.5/uc_0.1.5_Darwin_x86_64.tar.gz"
+      sha256 "2e3db2b6029d1f93facd8d9e39831c81e1b8d45c889662e6482d70fd54b68233"
 
       define_method(:install) do
         bin.install "uc"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/eftakhairul/uc/releases/download/v0.1.4/uc_0.1.4_Darwin_arm64.tar.gz"
-      sha256 "42c0b307d3bf8f48db6c8fe40a90565a2d0a2924b4a7d74e7e62df25e70f7cd4"
+      url "https://github.com/eftakhairul/uc/releases/download/v0.1.5/uc_0.1.5_Darwin_arm64.tar.gz"
+      sha256 "d96d2a14b17c8c4703d5c3a68425224de42c64e946dbed27c4f0b91d8f1a187d"
 
       define_method(:install) do
         bin.install "uc"
@@ -29,15 +29,15 @@ class Uc < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eftakhairul/uc/releases/download/v0.1.4/uc_0.1.4_Linux_x86_64.tar.gz"
-      sha256 "be51face970c8b9043e5eb33addea02b38fac42664b0e3970621ebcbf80bc924"
+      url "https://github.com/eftakhairul/uc/releases/download/v0.1.5/uc_0.1.5_Linux_x86_64.tar.gz"
+      sha256 "35af4378eac00505a799e4413e38032a570719080c1b6ba18386247791f24c1f"
       define_method(:install) do
         bin.install "uc"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eftakhairul/uc/releases/download/v0.1.4/uc_0.1.4_Linux_arm64.tar.gz"
-      sha256 "79cc6897f363bc453dcc937662a117c1cb189cdb7ec1ac3ef0e0bce38612a053"
+      url "https://github.com/eftakhairul/uc/releases/download/v0.1.5/uc_0.1.5_Linux_arm64.tar.gz"
+      sha256 "1f0d596d4c58a2c551399b1d46caee8c8d9c4dd65e0acc58923fb96411931385"
       define_method(:install) do
         bin.install "uc"
       end
